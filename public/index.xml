@@ -1,0 +1,33 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Erfan Faridi</title>
+        <link>http://localhost:1313/</link>
+        <description>Hugo theme - LoveIt</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Fri, 06 Mar 2020 21:29:01 &#43;0800</lastBuildDate>
+            <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+    <title>Theme Documentation - Basics</title>
+    <link>http://localhost:1313/theme-documentation-basics/</link>
+    <pubDate>Fri, 06 Mar 2020 21:29:01 &#43;0800</pubDate>
+    <author>Dillon</author>
+    <guid>http://localhost:1313/theme-documentation-basics/</guid>
+    <description><![CDATA[<p>Discover what the Hugo - <strong>LoveIt</strong> theme is all about and the core-concepts behind it.</p>]]></description>
+</item>
+<item>
+    <title></title>
+    <link>http://localhost:1313/hello/</link>
+    <pubDate>Mon, 01 Jan 0001 00:00:00 &#43;0000</pubDate>
+    <author>Erfan Faridi</author>
+    <guid>http://localhost:1313/hello/</guid>
+    <description><![CDATA[<p>Hello This is test Text</p>]]></description>
+</item>
+<item>
+    <title></title>
+    <link>http://localhost:1313/redlock-post/</link>
+    <pubDate>Mon, 01 Jan 0001 00:00:00 &#43;0000</pubDate>
+    <author>Erfan Faridi</author>
+    <guid>http://localhost:1313/redlock-post/</guid>
+    <description><![CDATA[<p>how really redloc works?</p>]]></description>
+</item>
+</channel>
+</rss>
